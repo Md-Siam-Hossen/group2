@@ -6,7 +6,8 @@ public class TextTool {
 
         Scanner sc = new Scanner(System.in);
 
-        String s;
+
+	String s;
         int a=0,b=0,c=0;
         int i=0;
 
