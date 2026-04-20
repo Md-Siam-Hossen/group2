@@ -64,6 +64,7 @@ public class TextTool {
                 vaoul_count++;
         }
 
+
         System.out.println("Extra vowel check: "+vaoul_count);
 
 	scan.close();
